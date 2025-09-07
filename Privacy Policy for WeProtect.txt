@@ -1,0 +1,33 @@
+Privacy Policy for WeProtect
+
+Effective date: September 8, 2025
+
+WeProtect is a personal safety application designed to help users stay safe by providing SOS alerts, real-time location sharing, SMS and in-app notifications to guardians, safety resources, and additional features such as a timer and fake call for emergency situations. We value your trust and are committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information.
+
+Information We Collect
+
+The App may request the following permissions:
+• Location (precise & approximate): Used to share your real-time location with selected contacts during emergencies.
+• Storage (read & write): Used to save and manage app-related files (such as settings or cached data).
+• Camera & Microphone: Camera is used if you enable SOS recording. Microphone is used for SOS recording as well as to enable fake call features.
+• SMS (send & receive): Used to notify guardians or send SOS alerts when internet access is unavailable.
+
+How We Use Information
+• To send SOS alerts and location updates during emergencies.
+• To allow users to schedule timers for safety checks.
+• To provide fake call functionality for personal safety.
+• To deliver important notifications and SMS alerts.
+• To provide safety tips and emergency hotline resources.
+
+Data Security
+WeProtect does not sell or share your personal information with third parties. All sensitive data (such as location and SMS alerts) is used only for your safety features within the App.
+
+Your Consent
+By using the App, you consent to the collection and use of information in accordance with this Privacy Policy.
+
+Changes to This Policy
+We may update this Privacy Policy from time to time. Any changes will be reflected here with an updated effective date.
+
+Contact Us
+If you have any questions or concerns about this Privacy Policy, please contact us at:
+aunchir1020@gmail.com
